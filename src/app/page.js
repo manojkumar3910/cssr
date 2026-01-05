@@ -55,30 +55,30 @@ export default function Home() {
             {/* Image Grid */}
             <div className="relative">
               <div className="grid grid-cols-2 gap-4">
-                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800" alt="Construction Site" className="rounded-2xl shadow-xl w-full h-64 object-cover transform translate-y-8" />
-                <img src="https://images.unsplash.com/photo-1581094794329-cd136ce4ebd9?auto=format&fit=crop&q=80&w=800" alt="Surveying Equipment" className="rounded-2xl shadow-xl w-full h-64 object-cover" />
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800" alt="Construction Site" className="rounded-2xl shadow-xl w-full h-64 object-cover transform translate-y-8 animate-fadeInLeft" />
+                <img src="https://images.unsplash.com/photo-1581094794329-cd136ce4ebd9?auto=format&fit=crop&q=80&w=800" alt="Surveying Equipment" className="rounded-2xl shadow-xl w-full h-64 object-cover animate-fadeInRight delay-200" />
               </div>
               {/* Floating Badge */}
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-blue-900 text-white p-6 rounded-full shadow-2xl border-4 border-white text-center w-40 h-40 flex flex-col items-center justify-center z-10">
-                <span className="text-4xl font-bold">10+</span>
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-blue-900 text-white p-6 rounded-full shadow-2xl border-4 border-white text-center w-40 h-40 flex flex-col items-center justify-center z-10 animate-zoomIn delay-300">
+                <span className="text-4xl font-bold animate-pulse-slow">10+</span>
                 <span className="text-xs uppercase tracking-wide mt-1">Years of Excellence</span>
               </div>
             </div>
 
             {/* Content */}
-            <div className="lg:pl-8">
-              <h4 className="text-blue-600 font-bold uppercase tracking-widest mb-4">Who We Are</h4>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6 leading-tight">
+            <div className="lg:pl-8 animate-fadeInRight delay-400">
+              <h4 className="text-blue-600 font-bold uppercase tracking-widest mb-4 animate-fadeInUp">Who We Are</h4>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6 leading-tight animate-fadeInUp delay-100">
                 Building the Future with <br /><span className="text-blue-600">Precision & Partnership</span>
               </h2>
               <div className="space-y-6 text-gray-600 text-lg leading-relaxed">
-                <p>
+                <p className="animate-fadeInUp delay-200">
                   <strong className="text-gray-900">GSSR Consructsun LLP</strong> works in association with Deccon Engineering and believes in a collaborative approach towards project completion. We prioritize our clients' vision and goals to achieve success.
                 </p>
-                <div className="pl-6 border-l-4 border-orange-500 italic text-gray-700">
+                <div className="pl-6 border-l-4 border-orange-500 italic text-gray-700 animate-fadeInUp delay-300">
                   "With our team of experts and commitment to excellence, our aim is to become a leading name in the construction industry."
                 </div>
-                <p>
+                <p className="animate-fadeInUp delay-400">
                   We look forward to serving our clients in the long term, building relationships founded on trust, quality, and delivered results.
                 </p>
               </div>
@@ -96,16 +96,16 @@ export default function Home() {
 
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">GSSR Survey Division</h2>
-            <div className="w-24 h-1 bg-orange-500 mx-auto mb-8"></div>
-            <p className="text-xl text-gray-300 leading-relaxed">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 animate-fadeInDown">GSSR Survey Division</h2>
+            <div className="w-24 h-1 bg-orange-500 mx-auto mb-8 animate-slideInUp"></div>
+            <p className="text-xl text-gray-300 leading-relaxed animate-fadeInUp delay-100">
               A fully qualified territory-based land surveying firm providing all levels of engineering and construction surveying services.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Feature 1 */}
-            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group">
+            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group animate-slideInUp">
               <div className="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <span className="text-3xl">👷</span>
               </div>
@@ -116,7 +116,7 @@ export default function Home() {
             </div>
 
             {/* Feature 2 */}
-            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group">
+            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group animate-slideInUp delay-100">
               <div className="w-16 h-16 bg-orange-600 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <span className="text-3xl">🛡️</span>
               </div>
@@ -127,7 +127,7 @@ export default function Home() {
             </div>
 
             {/* Feature 3 */}
-            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group">
+            <div className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-colors group animate-slideInUp delay-200">
               <div className="w-16 h-16 bg-blue-500 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <span className="text-3xl">🛰️</span>
               </div>
@@ -139,7 +139,7 @@ export default function Home() {
           </div>
 
           <div className="mt-16 text-center">
-            <Link href="/services" className="inline-block px-10 py-4 border border-blue-500 text-blue-400 font-bold rounded-full hover:bg-blue-600 hover:text-white transition-all uppercase tracking-wide">
+            <Link href="/services" className="inline-block px-10 py-4 border border-blue-500 text-blue-400 font-bold rounded-full hover:bg-blue-600 hover:text-white transition-all uppercase tracking-wide animate-fadeInUp delay-300">
               Explore Survey Services
             </Link>
           </div>
@@ -150,13 +150,13 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-20 bg-blue-600">
         <div className="container mx-auto px-6 text-center text-white">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Start Your Project?</h2>
-          <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 animate-fadeInUp">Ready to Start Your Project?</h2>
+          <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto animate-fadeInUp delay-100">
             Contact GSSR Consructsun LLP today for collaborative engineering and precision surveying solutions.
           </p>
           <Link
             href="/contact"
-            className="bg-white text-blue-800 px-10 py-4 rounded-lg font-bold shadow-xl hover:shadow-2xl hover:bg-gray-100 transition-all text-lg"
+            className="inline-block bg-white text-blue-800 px-10 py-4 rounded-lg font-bold shadow-xl hover:shadow-2xl hover:bg-gray-100 transition-all text-lg animate-slideInUp delay-200"
           >
             Get in Touch
           </Link>
