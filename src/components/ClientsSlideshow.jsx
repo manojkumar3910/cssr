@@ -14,16 +14,16 @@ const clients = [
 
 export default function ClientsSlideshow() {
     return (
-        <section className="py-16 bg-gray-50 overflow-hidden border-t border-gray-100">
+        <section className="py-16 bg-stone-50 overflow-hidden border-t border-gray-100">
             <div className="container mx-auto px-6 text-center mb-12">
                 <h2 className="text-3xl md:text-3xl font-bold text-gray-800 uppercase tracking-wide">Our Clients</h2>
-                <div className="w-16 h-1 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+                <div className="w-16 h-1 bg-amber-500 mx-auto mt-4 rounded-full"></div>
             </div>
 
             <div className="relative w-full overflow-hidden">
                 {/* Gradients for fading edges */}
-                <div className="absolute top-0 left-0 w-24 h-full bg-gradient-to-r from-gray-50 to-transparent z-10 pointer-events-none"></div>
-                <div className="absolute top-0 right-0 w-24 h-full bg-gradient-to-l from-gray-50 to-transparent z-10 pointer-events-none"></div>
+                <div className="absolute top-0 left-0 w-24 h-full bg-gradient-to-r from-stone-50 to-transparent z-10 pointer-events-none"></div>
+                <div className="absolute top-0 right-0 w-24 h-full bg-gradient-to-l from-stone-50 to-transparent z-10 pointer-events-none"></div>
 
                 <div className="w-max clients-scroll-container">
                     {/* Duplicate list multiple times to ensure seamless scrolling on large screens */}

@@ -2,13 +2,13 @@ import Link from 'next/link';
 
 export default function Footer() {
     return (
-        <footer className="bg-gray-900 text-white pt-16 pb-8">
+        <footer className="bg-stone-900 text-white pt-16 pb-8" style={{ borderTop: '3px solid #F59E0B' }}>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
 
                     {/* Column 1: Company Info */}
                     <div className="space-y-6">
-                        <h2 className="text-2xl font-bold tracking-wider text-blue-500">
+                        <h2 className="text-2xl font-bold tracking-wider text-amber-500">
                             GSSR CONSTRUCSUN LLP
                         </h2>
                         <div className="text-gray-400 space-y-2 text-sm leading-relaxed">
@@ -18,49 +18,49 @@ export default function Footer() {
                         </div>
                         <div className="space-y-2 text-sm text-gray-300">
                             <p className="flex items-center gap-2">
-                                <span className="text-blue-500">📞</span> +91 9840066122
+                                <span className="text-amber-500">📞</span> +91 9840066122
                             </p>
                             <p className="flex items-center gap-2">
-                                <span className="text-blue-500">📞</span> +91 9677666122
+                                <span className="text-amber-500">📞</span> +91 9677666122
                             </p>
                             <p className="flex items-center gap-2">
-                                <span className="text-blue-500">📞</span> +91 9840566122
+                                <span className="text-amber-500">📞</span> +91 9840566122
                             </p>
                             <p className="flex items-center gap-2">
-                                <span className="text-blue-500">☎️</span> 044 22455477
+                                <span className="text-amber-500">☎️</span> 044 22455477
                             </p>
                             <p className="flex items-center gap-2 mt-4">
-                                <span className="text-blue-500">✉️</span> gsdeccon@gmail.com
+                                <span className="text-amber-500">✉️</span> gsdeccon@gmail.com
                             </p>
                         </div>
                     </div>
 
                     {/* Column 2: Quick Links */}
                     <div>
-                        <h3 className="text-lg font-semibold mb-6 border-b-2 border-blue-500 inline-block pb-1">Quick Links</h3>
+                        <h3 className="text-lg font-semibold mb-6 border-b-2 border-amber-500 inline-block pb-1">Quick Links</h3>
                         <ul className="space-y-4">
                             <li>
-                                <Link href="/" className="text-gray-400 hover:text-blue-400 transition-colors uppercase text-sm tracking-wide block">
+                                <Link href="/" className="text-gray-400 hover:text-amber-400 transition-colors uppercase text-sm tracking-wide block">
                                     Home
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/about" className="text-gray-400 hover:text-blue-400 transition-colors uppercase text-sm tracking-wide block">
+                                <Link href="/about" className="text-gray-400 hover:text-amber-400 transition-colors uppercase text-sm tracking-wide block">
                                     About Us
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/services" className="text-gray-400 hover:text-blue-400 transition-colors uppercase text-sm tracking-wide block">
+                                <Link href="/services" className="text-gray-400 hover:text-amber-400 transition-colors uppercase text-sm tracking-wide block">
                                     Services
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/gallery" className="text-gray-400 hover:text-blue-400 transition-colors uppercase text-sm tracking-wide block">
+                                <Link href="/gallery" className="text-gray-400 hover:text-amber-400 transition-colors uppercase text-sm tracking-wide block">
                                     Gallery
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/contact" className="text-gray-400 hover:text-blue-400 transition-colors uppercase text-sm tracking-wide block">
+                                <Link href="/contact" className="text-gray-400 hover:text-amber-400 transition-colors uppercase text-sm tracking-wide block">
                                     Contact Us
                                 </Link>
                             </li>
@@ -69,7 +69,7 @@ export default function Footer() {
 
                     {/* Column 3: Deccon House / Extra Content */}
                     <div className="lg:col-span-2">
-                        <h3 className="text-lg font-semibold mb-6 border-b-2 border-blue-500 inline-block pb-1">Deccon House</h3>
+                        <h3 className="text-lg font-semibold mb-6 border-b-2 border-amber-500 inline-block pb-1">Deccon House</h3>
                         <p className="text-gray-400 text-sm leading-relaxed mb-6">
                             Building dreams with precision and excellence. We are committed to delivering top-notch engineering and contracting services across Tamil Nadu.
                         </p>
@@ -109,7 +109,7 @@ export default function Footer() {
 
                 <div className="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
                     <p>Copyright 2026 All Rights Reserved by GSSR CONSTRUCSUN LLP</p>
-                    <p className="mt-2 md:mt-0">Designed by <span className='text-blue-500 font-medium'>Professional UI</span></p>
+                    <p className="mt-2 md:mt-0">Designed by <span className='text-amber-500 font-medium'>Professional UI</span></p>
                 </div>
             </div>
         </footer>

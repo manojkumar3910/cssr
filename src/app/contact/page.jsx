@@ -31,7 +31,8 @@ export default function ContactPage() {
             <section className="relative h-[40vh] min-h-[400px] flex items-center justify-center text-white overflow-hidden">
                 <div className="absolute inset-0 bg-cover bg-center"
                     style={{ backgroundImage: "url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2670&auto=format&fit=crop')" }}>
-                    <div className="absolute inset-0 bg-slate-900/80"></div>
+                    <div className="absolute inset-0 bg-stone-900/85"></div>
+                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-amber-500 z-10"></div>
                 </div>
                 <div className="relative z-10 text-center container mx-auto px-6">
                     <h1 className="text-4xl md:text-6xl font-bold mb-4 animate-fadeInUp">Get in Touch</h1>
@@ -41,7 +42,7 @@ export default function ContactPage() {
                 </div>
             </section>
 
-            <section className="py-20 bg-gray-50">
+            <section className="py-20 bg-stone-50">
                 <div className="container mx-auto px-6">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
 
@@ -49,14 +50,14 @@ export default function ContactPage() {
                         <div className="space-y-12">
                             <div>
                                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Contact Information</h2>
-                                <div className="w-20 h-1.5 bg-blue-600 rounded-full mb-8"></div>
+                                <div className="w-20 h-1.5 bg-amber-600 rounded-full mb-8"></div>
                                 <p className="text-gray-600 text-lg leading-relaxed mb-8">
                                     Reach out to our team for consultations, project estimates, or any inquiries regarding our services.
                                 </p>
                             </div>
 
                             <div className="flex items-start space-x-6">
-                                <div className="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0 text-2xl text-blue-600">
+                                <div className="w-14 h-14 bg-amber-100 flex items-center justify-center flex-shrink-0 text-2xl text-amber-700">
                                     📍
                                 </div>
                                 <div>
@@ -109,7 +110,7 @@ export default function ContactPage() {
                                             id="name"
                                             name="name"
                                             required
-                                            className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-200 transition-all outline-none"
+                                            className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-amber-500 focus:bg-white focus:ring-2 focus:ring-amber-200 transition-all outline-none"
                                             placeholder="John Doe"
                                             value={formState.name}
                                             onChange={handleChange}
@@ -122,7 +123,7 @@ export default function ContactPage() {
                                             id="email"
                                             name="email"
                                             required
-                                            className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-200 transition-all outline-none"
+                                            className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-amber-500 focus:bg-white focus:ring-2 focus:ring-amber-200 transition-all outline-none"
                                             placeholder="john@example.com"
                                             value={formState.email}
                                             onChange={handleChange}
@@ -136,7 +137,7 @@ export default function ContactPage() {
                                         type="tel"
                                         id="phone"
                                         name="phone"
-                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-200 transition-all outline-none"
+                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-amber-500 focus:bg-white focus:ring-2 focus:ring-amber-200 transition-all outline-none"
                                         placeholder="+91 ..."
                                         value={formState.phone}
                                         onChange={handleChange}
@@ -148,7 +149,7 @@ export default function ContactPage() {
                                     <select
                                         id="subject"
                                         name="subject"
-                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-200 transition-all outline-none"
+                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-amber-500 focus:bg-white focus:ring-2 focus:ring-amber-200 transition-all outline-none"
                                         value={formState.subject}
                                         onChange={handleChange}
                                     >
@@ -167,7 +168,7 @@ export default function ContactPage() {
                                         name="message"
                                         rows="5"
                                         required
-                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-200 transition-all outline-none resize-none"
+                                        className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-amber-500 focus:bg-white focus:ring-2 focus:ring-amber-200 transition-all outline-none resize-none"
                                         placeholder="How can we help you?"
                                         value={formState.message}
                                         onChange={handleChange}
@@ -176,7 +177,7 @@ export default function ContactPage() {
 
                                 <button
                                     type="submit"
-                                    className="w-full py-4 bg-blue-600 text-white font-bold rounded-lg shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all transform hover:-translate-y-1"
+                                    className="w-full py-4 bg-amber-600 text-white font-bold rounded-lg shadow-lg hover:bg-amber-700 hover:shadow-xl transition-all transform hover:-translate-y-1"
                                 >
                                     Send Message
                                 </button>
@@ -199,7 +200,7 @@ export default function ContactPage() {
                     referrerPolicy="no-referrer-when-downgrade"
                 ></iframe>
                 {/* Helper overlay to make map interactive only when needed or just style it */}
-                <div className="absolute inset-0 pointer-events-none border-t-4 border-blue-500/20"></div>
+                <div className="absolute inset-0 pointer-events-none border-t-4 border-amber-500/20"></div>
             </section>
         </div>
     );
